@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Browser Engine Benchmarks &amp; Zero-Upload Web Architecture — Rocky Yang</title>
+<meta name="description" content="Client-side WebCodecs, GIF89a disposal, bidirectional BFS word-graph, orthographic 3D scale, and taxonomic deduction benchmarks across seven zero-upload browser apps.">
+<style>
+  :root{--bg:#0b1020;--card:#131b31;--ink:#e8eefc;--muted:#9fb0d6;--accent:#66d9ef;--border:#243252}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+  main{max-width:960px;margin:0 auto;padding:40px 20px 80px}
+  h1{font-size:2rem;margin:0 0 12px}
+  .lead{color:var(--muted);max-width:740px;margin-bottom:32px}
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--border);border-radius:10px;overflow:hidden;margin:24px 0 36px}
+  th,td{padding:12px 14px;border-bottom:1px solid var(--border);text-align:left;font-size:.95rem}
+  th{background:#182341;color:#fff}
+  a{color:var(--accent);text-decoration:none;font-weight:600}
+  a:hover{text-decoration:underline}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px}
+  .card h2{font-size:1.1rem;margin:0 0 8px}
+  .card p{color:var(--muted);font-size:.92rem;margin:0 0 12px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Client-Side Browser Engine Benchmarks (2026)</h1>
+  <p class="lead">Measured core script budgets, zero-upload media pipeline latencies, and deterministic puzzle-solver runtimes across seven production browser applications maintained by Rocky Yang.</p>
+
+  <table>
+    <thead>
+      <tr><th>Project</th><th>Core JS Budget</th><th>Key Engine Primitive</th><th>Live App</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Offline GIF Editor</td><td>93.2 KB</td><td>GIF89a frame disposal + flood-fill alpha + WebCodecs</td><td><a href="https://offlinegifeditor.com/">offlinegifeditor.com</a></td></tr>
+      <tr><td>Audio Visualizer Online</td><td>97.6 KB</td><td>Web Audio FFT AnalyserNode + 5-format WebCodecs export</td><td><a href="https://audiovisualizeronline.com/">audiovisualizeronline.com</a></td></tr>
+      <tr><td>MakeMeRap</td><td>Edge Worker</td><td>Audio-first bar cadence sync + AI rap video pipeline</td><td><a href="https://makemerap.com/">makemerap.com</a></td></tr>
+      <tr><td>Get Word Ladder</td><td>Split lexicon</td><td>52,068-word wildcard BFS + 79,648-word Word Chain</td><td><a href="https://getwordladder.com/">getwordladder.com</a></td></tr>
+      <tr><td>Play Size Comparison</td><td>61.0 KB</td><td>269 orthographic 3D items + 84 LAEA equal-area reliefs</td><td><a href="https://playsizecomparison.com/">playsizecomparison.com</a></td></tr>
+      <tr><td>Guess The Animal Game</td><td>59.1 KB</td><td>365-species taxonomy tree + 163 field audio calls</td><td><a href="https://guesstheanimalgame.com/">guesstheanimalgame.com</a></td></tr>
+      <tr><td>Puzzle Fern</td><td>Zero-font static</td><td>24 deterministic constraint solvers (Nonogram, Hashi)</td><td><a href="https://puzzlefern.com/">puzzlefern.com</a></td></tr>
+    </tbody>
+  </table>
+
+  <div class="grid">
+    <section class="card">
+      <h2>1. Offline GIF89a &amp; WebCodecs Studio</h2>
+      <p>Zero-upload browser GIF editing with per-frame Cutout and Visual FX scoping (All frames, This frame, or Filmstrip range), plus dedicated tools for <a href="https://offlinegifeditor.com/merge-gifs">Merge GIFs</a>, <a href="https://offlinegifeditor.com/webp-to-gif">WebP to GIF</a>, <a href="https://offlinegifeditor.com/gif-to-mp4">GIF to MP4</a>, and <a href="https://offlinegifeditor.com/blur-gif">Blur GIF</a>.</p>
+      <a href="https://offlinegifeditor.com/">Open Offline GIF Editor &rarr;</a>
+    </section>
+    <section class="card">
+      <h2>2. Deterministic Web Audio Visualizer</h2>
+      <p>Renders 60 FPS spectrum visualizers offline in the browser and exports MP4, WebM, MOV, GIF, and transparent overlays with zero uploads or watermarks.</p>
+      <a href="https://audiovisualizeronline.com/">Open Audio Visualizer Online &rarr;</a>
+    </section>
+    <section class="card">
+      <h2>3. Beat-Synced AI Rap Video Studio</h2>
+      <p>Generates custom rap tracks and lip-synced music videos from lyrics or prompts, supported by structured 8-bar verse and cadence guides.</p>
+      <a href="https://makemerap.com/">Open MakeMeRap &rarr;</a>
+    </section>
+    <section class="card">
+      <h2>4. Bidirectional BFS Word Ladder &amp; Chain</h2>
+      <p>Daily 4-letter and 5-letter ladders, 79,648-word Word Chain mode, CC0 classroom worksheets, and the instant 3-to-7-letter <a href="https://getwordladder.com/solver">Word Ladder Solver</a>.</p>
+      <a href="https://getwordladder.com/">Play Get Word Ladder &rarr;</a>
+    </section>
+    <section class="card">
+      <h2>5. Real-World 3D Scale Estimation</h2>
+      <p>Compares 269 verified real-world objects across seven orders of magnitude using logarithmic projection and offline 1200&times;630 PNG share cards.</p>
+      <a href="https://playsizecomparison.com/">Play Size Comparison &rarr;</a>
+    </section>
+    <section class="card">
+      <h2>6. 365-Species Taxonomic Wildlife Deduction</h2>
+      <p>Normalized kingdom-to-species deduction tree paired with 730 curated focal-cropped photos, 163 real wildlife recordings, and 15 cited zoology guides.</p>
+      <a href="https://guesstheanimalgame.com/">Play Guess The Animal Game &rarr;</a>
+    </section>
+    <section class="card">
+      <h2>7. 24 Deterministic Browser Logic Puzzles</h2>
+      <p>Pure client-side constraint solvers verifying unique solvability across <a href="https://puzzlefern.com/nonogram-solver/">Nonogram Solver</a>, <a href="https://puzzlefern.com/hashi/">Hashi Bridges</a>, Lights Out, Water Sort, and Word Search.</p>
+      <a href="https://puzzlefern.com/">Play Puzzle Fern &rarr;</a>
+    </section>
+  </div>
+</main>
+</body>
+</html>
